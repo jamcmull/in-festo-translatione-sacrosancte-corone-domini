@@ -1,0 +1,274 @@
+\documentclass[14pt]{extarticle}
+\RequirePackage[latin]{babel}
+\RequirePackage{color}
+\RequirePackage{lettrine}
+
+
+\newcommand{\latin}[1]{%
+\foreignlanguage{latin}{#1}%
+}
+
+\newcommand{\latinpart}{%
+\selectlanguage{latin}%
+}
+
+\renewcommand{\LettrineFontHook}{\color{red}}
+
+\newcommand{\leslettrine}[1]{%
+\lettrine{#1}{}
+}
+
+\newcommand{\caplettrine}[1]{%
+\lettrine{\textcolor{black}{#1}}{}
+}
+
+% 1: optional stuff; 2: date; 3: saint; 4: type; 5: class
+\newcommand\feasttitle[5][]{%
+\begin{center}
+\noindent\normalsize\textcolor{red}{#2}\\%
+\uppercase{#3}\\%
+#4\\%
+\textcolor{red}{#5 \classword}\\%
+\small\textcolor{red}{#1}%
+\end{center}
+}
+
+\newcommand\page[1]{%
+\textcolor{black}{#1}%
+}
+
+\newcommand\hourheading[1]{%
+\begin{center}
+\normalsize\textbf{#1}\\%
+\end{center}
+}
+
+\newcommand{\lessontitle}[1]{%
+\begin{center}
+%\vspace{-2em}
+\noindent\normalsize\textcolor{black}{#1}
+\end{center}
+}
+
+\newcommand{\psalmheading}[1]{%
+\begin{center}
+\noindent\normalsize\textcolor{red}{#1}
+\end{center}
+}
+
+\newcommand{\lessonheading}[1]{%
+\begin{center}
+\noindent\normalsize\textcolor{red}{#1}
+\end{center}
+}
+
+\newcommand{\prayerheading}[1]{%
+\begin{center}
+\noindent\normalsize\textcolor{red}{#1}
+\vspace{-1em}
+\end{center}
+}
+
+\newcommand{\lessonsource}[1]{%
+\begin{center}
+\vspace{-1em}
+\noindent\footnotesize\textcolor{red}{#1}
+\normalsize\vspace{-1em}
+\end{center}
+}
+
+\newcommand\instruct[1]{%
+\footnotesize\textcolor{red}{#1}\normalsize\\% 
+}
+
+\newcommand\blackinstruct[1]{%
+\small\textcolor{black}{#1}\normalsize%
+}
+
+\newcommand\markup[1]{%
+\normalsize\textcolor{red}{#1}%
+}
+
+\newcommand\greatsize{\Large}
+
+\newcommand\greatfeast[2]{%
+\begin{center}%
+\noindent\normalsize{#2}\\%
+\vspace*{0.5em}\greatsize\textcolor{red}{\uppercase{#1}}%
+\end{center}
+}
+
+\usepackage{gregoriosyms}
+\usepackage{multicol}
+
+\setlength{\columnsep}{0.5cm}
+\setlength{\columnseprule}{0.4pt}
+\renewcommand{\columnseprulecolor}{\color{red}}
+
+\begin{document}
+
+\latinpart
+
+\greatfeast{In festo translatione sacrosancte corone Domini.}{Die 11. Augusti.}
+
+\begin{multicols}{2}
+
+\prayerheading{Introitus.}
+
+\leslettrine{G}audeámus omnes in Dómino, diem festum
+celebrántes sub honóre corone Domini:
+de cuius sollemnitáte gaudent Angeli
+et colláudant Fílium Dei.
+\markup{Ps. 46, 2.} Omnes gentes, pláudite mánibus:
+iubiláte Deo in voce exsultatiónis.
+\markup{\Vbar.} Gloria Patri.
+
+\prayerheading{Oratio.}
+
+\leslettrine{P}ræsta, quǽsumus, omnípotens Deus:
+ut, qui in memóriam passiónis Dómini nostri Iesu Christi Corónam eius spíneam venerámur in terris,
+ab ipso glória et honóre coronári mereámur in cœlis: Qui tecum.
+
+\lessontitle{Léctio libri Sapiéntiæ.}
+\lessonsource{Cant. 3, 7-11; 4, 1, 8.}
+\leslettrine{E}n léctulum Salomónis sexagínta fortes ámbiunt ex fortíssimis Israël:
+omnes tenéntes gládios et ad bella doctíssimi:
+uniuscuiúsque ensis super femur suum propter timóres noctúrnos.
+Férculum fecit sibi rex Sálomon de lignis Líbani:
+colúmnas eius fecit argénteas, reclinatórium áureum, ascénsum purpúreum:
+média caritáte constrávit propter fílias Ierúsalem.
+Egredímini et vidéte, fíliæ Sion, regem Salomónem in diadémate,
+quo coronávit illum mater sua in die desponsatiónis illíus
+et in die lætítiae cordis eius.
+Quam pulchra es, amíca mea, quam pulchra es!
+Oculi tui columbárum, absque eo, quod intrínsecus latet.
+Veni de Líbano, sponsa mea, veni de Líbano, veni: coronáberis.
+
+\vspace{1em}
+
+\markup{Graduale. Eccli. 45, 14.}
+Coróna áurea super caput eius:
+expréssa signo sanctitátis, glória honóris
+et opus fortitúdinis.
+\markup{\Vbar. Ps. 20, 4.}
+Quóniam prævenísti eum in
+benedictiónibus dulcédinis:
+posuísti in cápite eius corónam de
+lápide pretióso.
+
+\vspace{1em}
+
+Alleluia. Alleluia. \markup{\Vbar.}
+A corona spinea vita surgit aurea
+mirificeque mutata tropice fit corona
+rosea aurea. Alleluia.
+
+\prayerheading{Sequentia.}
+\leslettrine{R}egis et pontificis\\
+Dyadema mysticis\\
+Honoremus laudibus.
+
+\markup{I}ocundemur tropicis\\
+Canticis angelicis\\
+Concordemus moribus.
+
+\markup{I}n corona Domini\\
+Forme datur homini\\
+Pulchre necessaria.
+
+\markup{S}pina mortis stimulus\\
+Sed corone circulus\\
+Mortis est victoria.
+
+\markup{L}evitas harundinis\\
+Levis casus hominis\\
+Cor natura labile.
+
+\markup{F}ert coronam spineam\\
+Spinam harundineam\\
+Cor contritum humile.
+
+\markup{S}pina pungit cor elatum\\
+Cor emollit induratum\\
+Pungens ex harundine.
+
+\markup{O}rbis orbes est corone\\
+Vel unguentum vite bone\\
+Fragrans ex dulcedine.
+
+\markup{H}anc coronam hodie\\
+Nostre confert gallie\\
+Rex misericordie.
+
+\markup{C}uius testimonia\\
+Vera clamant omnia\\
+Mundus et demonia.
+
+\markup{H}ec pugnantis galea\\
+Triumphantis laurea\\
+Tyara pontificis.
+
+\markup{P}rimum fuit spinea\\
+Post modum fit aurea\\
+Tactu sacri verticis.
+
+\markup{H}anc celorum rex portavit\\
+Honoravit et sacravit\\
+Suo sacro capite.
+
+\markup{I}n hac galea pugnavit\\
+Cum antiquum hostem stravit\\
+Triumphans in stipite.
+
+\markup{I}hesu pie Ihesu bone\\
+Nostro nobis in agone\\
+Largire victoriam.
+
+\markup{M}ores nostros sic compone\\
+Ut perpetue corone,\\
+Mereamur gloriam.
+
+\markup{A}men.
+
+\lessontitle{\markup{\grealtcross} Sequéntia sancti Evangélii secúndum Ioánnem.}
+\lessonsource{Ioann. 19, 1-5.}
+\leslettrine{I}n illo témpore: Apprehéndit Pilátus Iesum et flagellávit.
+Et mílites plecténtes corónam de spinis, imposuérunt cápiti eius:
+et veste purpúrea circumdedérunt eum.
+Et veniébant ad eum et dicébant:
+Ave, Rex Iudæórum: et dabant ei álapas.
+Exívit ergo íterum Pilátus foras et dicit eis:
+Ecce, addúco vobis eum foras, ut cognoscátis, quia nullam invénio in eo causam.
+Exivit ergo Iesus portans corónam spíneam et purpúreum vestiméntum.
+
+\vspace{1em}
+
+\markup{Offertorium. Is. 62, 3.}
+Lauda Iherusalem Dominum quia dabit tibi
+coronam pro cinerea et erisb coronac glorie
+in manu Domini dyademad regni in manu
+dei tui. Alleluia.
+
+\prayerheading{Secreta.}
+\leslettrine{T}uórum mílitum, Rex omnípotens, virtútem róbora:
+ut, quos in huius mortalitátis stádio unigéniti Fílii tui Coróna lætíficat;
+consummáto cursu certáminis, immortalitátis bravíum apprehéndant: Qui tecum.
+
+\vspace{1em}
+
+\instruct{Praefatio de Cruce.}
+
+\markup{Communio. Prov. 4, 9.}
+Lætáre, mater nostra,
+quia dabit Dóminus cápiti tuo augménta gratiárum,
+et coróna ínclita próteget te.
+
+\prayerheading{Postcommunio.}
+\leslettrine{S}úpplices te rogámus, omnípotens Deus:
+ut hæc sacraménta, quæ súmpsimus, per sacrosánctæ Fílii tui Corónæ,
+cuius sollémnia recensémus, virtútem,
+nobis profíciant ad medélam. Per eúndem Dóminum.
+
+\end{multicols}
+
+\end{document}
